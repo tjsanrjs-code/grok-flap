@@ -1,0 +1,18 @@
+[application]
+config/name="Grok Flap"
+config/description="그록의 우주 모험! 탭해서 날아라. 파이프 틀을 통과하며 최고 점수를 도전하세요."
+config/version="1.0.0"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+config/icon="res://assets/images/icon.jpg"
+
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+renderer/rendering_method="mobile"
+environment/defaults/default_clear_color=Color(0.02, 0.01, 0.06, 1)

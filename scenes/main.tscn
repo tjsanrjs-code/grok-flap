@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3 uid="uid://a1b2c3d4e5f6789012345678901234ab"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_grokflap"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_grokflap")
+
+[node name="PreviewBG" type="ColorRect" parent="."]
+offset_right = 720.0
+offset_bottom = 1280.0
+color = Color(0.04, 0.02, 0.08, 1)
+
+[node name="TitleLabel" type="Label" parent="."]
+offset_left = 60.0
+offset_top = 400.0
+offset_right = 660.0
+offset_bottom = 520.0
+theme_override_font_sizes/font_size = 72
+text = "GROK FLAP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="."]
+offset_left = 60.0
+offset_top = 540.0
+offset_right = 660.0
+offset_bottom = 620.0
+theme_override_font_sizes/font_size = 28
+text = "우주를 나는 그록의 모험"
+horizontal_alignment = 1
+
+[node name="Hint" type="Label" parent="."]
+offset_left = 40.0
+offset_top = 1100.0
+offset_right = 680.0
+offset_bottom = 1180.0
+theme_override_font_sizes/font_size = 22
+text = "Godot에서 Main 노드에 scripts/main.gd 연결 후 Play (F6)"
+horizontal_alignment = 1
+modulate = Color(0.7, 0.7, 0.8, 0.8)
